@@ -1,6 +1,6 @@
-![logo](https://github.com/Juan-Manuel-JMP/Juan-Manuel-JMP/blob/main/logo_fondo.png)
+
 <p align="center">
-  <a href="#"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Bienvenidos!+Soy+Juan+Manuel..&hearts;+;Desarrollador-Web+Full-Stack;...(❁´◡`❁)""></a>
+  <a href="#"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=purple&size=25&center=true&vCenter=true&width=600&height=100&lines=Bienvenidos!+Soy+Crystal+Sofía..&hearts;+;Desarrolladora-Web;...(❁´◡`❁)""></a>
 </p>
 <div align="center">
       <h2>
@@ -23,8 +23,6 @@
         <br>
         ⚡ Curiosidad <code>geek</code>: automatizo tareas con <code>Python</code>.
         <br>
-        💥 Me gusta la <code>ciencia</code>, la <code>tecnología</code> y jugar al
-        <code>fútbol</code>.
       </p>
     </div>
   </div>
@@ -238,9 +236,9 @@ PC
 ------
 
 <p align="cnter">  
-	Créditos: <a href="https://github.com/Juan-Manuel-JMP/">JMP</a>  
+	Créditos: <a href="https://github.com/CrystalC7/CrystalC7/">CSP</a>  
 <br>
-	Última Edición: 27/08/2025
+	Última Edición: 14/12/2026
 </p>
 
 ------
