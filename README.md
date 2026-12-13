@@ -1,6 +1,6 @@
 
 <p align="center">
-  <a href="#"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=purple&size=25&center=true&vCenter=true&width=600&height=100&lines=Bienvenidos!+Soy+Crystal+Sofía..&hearts;+;Desarrolladora-Web;...(❁´◡`❁)""></a>
+<a href="#"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=8A2BE2&size=25&center=true&vCenter=true&width=600&height=100&lines=Bienvenidos!+Soy+Crystal+Sofía..&hearts;+;Desarrolladora-Web;...(❁´◡`❁)"></a>
 </p>
 <div align="center">
       <h2>
